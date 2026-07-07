@@ -1,0 +1,17 @@
+# Cliente API Clima
+api.clima.token
+api.clima.endpoint
+api.clima.ciudad
+
+# Spring Mail
+spring.mail.host
+spring.mail.port
+spring.mail.username
+spring.mail.password
+spring.mail.properties.mail.smtp.auth
+spring.mail.properties.mail.smtp.starttls.enable
+
+
+
+programacion.medicion.frecuencia
+programacion.alerta.frecuencia
